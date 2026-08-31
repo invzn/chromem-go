@@ -1,3 +1,3 @@
-module github.com/philippgille/chromem-go
+module github.com/invzn/chromem-go
 
 go 1.21
